@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "seam-3plus1-app"
+version = "0.1.0"
+description = "Interactive Multi-Agent AI Control Plane & Colab Playground powered by seam-3plus1"
+requires-python = ">=3.10"
+dependencies = [
+    "seam-3plus1 @ git+https://github.com",
+    "streamlit>=1.32.0",
+    "plotly>=5.18.0",
+]
